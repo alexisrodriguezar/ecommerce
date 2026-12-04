@@ -1,0 +1,22 @@
+### Credenciales locales ###
+src/main/resources/application.properties
+
+### Maven ###
+target/
+!.mvn/wrapper/maven-wrapper.jar
+!**/src/main/**/target/
+!**/src/test/**/target/
+
+### IntelliJ IDEA ###
+.idea/
+*.iws
+*.iml
+*.ipr
+out/
+!**/src/main/**/out/
+!**/src/test/**/out/
+
+### VS Code y Sistema Operativo ###
+.vscode/
+.DS_Store
+Thumbs.db
